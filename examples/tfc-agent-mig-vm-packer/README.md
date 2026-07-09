@@ -19,7 +19,7 @@ In this example, Packer creates a VM image that has the following:
    ```sh
    # Export required variables
    export PROJECT_ID="your_gcp_project_id"
-   export TFC_AGENT_VERSION="1.12.0"
+   export TFC_AGENT_VERSION="1.28.2"
 
    # GCP commands to enable services
    gcloud config set project $PROJECT_ID

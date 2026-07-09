@@ -140,8 +140,8 @@ tags:
 - 'integration'
 substitutions:
   _DOCKER_IMAGE_DEVELOPER_TOOLS: 'cft/developer-tools'
-  _DOCKER_TAG_VERSION_DEVELOPER_TOOLS: '1.23'
-  _TFC_AGENT_VERSION: '1.12.0'
+  _DOCKER_TAG_VERSION_DEVELOPER_TOOLS: '1.26'
+  _TFC_AGENT_VERSION: '1.28.2'
 availableSecrets:
   secretManager:
   - versionName: $_TFE_TOKEN_SECRET_ID/versions/latest
