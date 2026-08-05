@@ -8,6 +8,17 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.3.0](https://github.com/vcolombo/terraform-google-tf-cloud-agents/compare/v0.2.0...v0.3.0) (2026-08-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* the tfc-agent-gke module now requires the google provider v7 or newer, inherited from kubernetes-engine module v44.
+
+### Features
+
+* modernize provider versions, CFT sub-modules, and test tooling ([9bfb4bd](https://github.com/vcolombo/terraform-google-tf-cloud-agents/commit/9bfb4bd3a86ace948bb734b819961e210e7c87fd))
+
 ## [0.2.0](https://github.com/GoogleCloudPlatform/terraform-google-tf-cloud-agents/compare/v0.1.2...v0.2.0) (2024-12-07)
 
 
