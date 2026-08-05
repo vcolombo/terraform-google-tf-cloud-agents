@@ -23,7 +23,7 @@ terraform {
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
-      version = ">= 2.0, < 3.0"
+      version = ">= 2.11, < 3.0"
     }
     random = {
       source  = "hashicorp/random"

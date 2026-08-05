@@ -32,10 +32,12 @@ steps:
     - "prepare"
 - id: docker-push
   name: "gcr.io/cloud-builders/docker"
+  env:
+  - 'TFC_AGENT_VERSION=$_TFC_AGENT_VERSION'
   script: |
     #!/usr/bin/env bash
     source test/setup/outputs.env
-    docker build -t us-central1-docker.pkg.dev/$_SETUP_PROJECT_ID/hashicorp/tfc-agent:latest -f examples/tfc-agent-gke-custom/Dockerfile examples/tfc-agent-gke-custom
+    docker build --build-arg TFC_AGENT_VERSION="$TFC_AGENT_VERSION" -t us-central1-docker.pkg.dev/$_SETUP_PROJECT_ID/hashicorp/tfc-agent:latest -f examples/tfc-agent-gke-custom/Dockerfile examples/tfc-agent-gke-custom
     docker push us-central1-docker.pkg.dev/$_SETUP_PROJECT_ID/hashicorp/tfc-agent:latest
   waitFor:
     - "sleep"
