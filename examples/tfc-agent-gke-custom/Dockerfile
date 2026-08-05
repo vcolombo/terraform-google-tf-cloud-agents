@@ -12,8 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-#hadolint ignore=DL3007
-FROM hashicorp/tfc-agent:latest
+ARG TFC_AGENT_VERSION=1.28.2
+FROM hashicorp/tfc-agent:${TFC_AGENT_VERSION}
 
 USER root
 
